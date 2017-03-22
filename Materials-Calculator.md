@@ -1,5 +1,6 @@
 ## Price calculator:
 Please, add all the numbers next to the components you choose from the [Materials.pdf](https://github.com/3DPrintAlcoi/Printer-1/blob/master/Materials.pdf) file, then search the value you got in the following list:
+`If there's any missing combination, please ask in issues page`
 ### 39: 
 Parts: _Bowden Extruder, Bed X, 7 segments screen, Double Hotend_
 
