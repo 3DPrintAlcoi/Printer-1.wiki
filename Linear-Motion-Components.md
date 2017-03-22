@@ -14,3 +14,8 @@ This is for orienting all the axis, for never getting blended:
 ![Smooth Rod](http://bcndynamics.com/sites/default/files/121-v-lisa.jpg)
 
 You can buy it from [https://www.amazon.es/dp/B01DXBG0HY/ref=wl_it_dp_o_pC_nS_img?_encoding=UTF8&colid=3JMDKDAOY8XZX&coliid=IUDHWFD3A76EH](Amazon)
+
+
+### Linear bearings
+These bearings are for smoothing linear movement through Smooth Rods, they are in the Smooth Rods, and fixed to the axis.
+![Linear Bearing](http://i.ebayimg.com/00/s/NTMzWDgwMA==/z/XK8AAOSwAL9UcTd2/$_35.JPG?set_id=2)
