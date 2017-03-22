@@ -1,0 +1,1 @@
+You can get all the list of components from [Amazon](http://amzn.eu/d8FnsKQ). You have only to buy the selected from the Materials Selector Page
