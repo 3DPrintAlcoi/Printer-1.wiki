@@ -1,6 +1,3 @@
-# Linear motion components
-## Here you can find all the info for buying and making to work your linear motion.
-
 ### Threaded rod:
 This is the main linar motion piece:
 [Threaded Rod Img](http://bcndynamics.com/sites/default/files/120-v-roscada_6.jpg)
