@@ -22,3 +22,9 @@ These bearings are for smoothing linear movement through Smooth Rods, they are i
 [Linear Bearing Img](http://i.ebayimg.com/00/s/NTMzWDgwMA==/z/XK8AAOSwAL9UcTd2/$_35.JPG?set_id=2)
 
 You can buy it from [Amazon](https://www.amazon.es/dp/B012C4NJTK/ref=wl_it_dp_o_pC_nS_img?_encoding=UTF8&colid=3JMDKDAOY8XZX&coliid=I3KXYJ6E29GPJR&psc=1)
+
+
+### Pulleys
+Those kind of rubber ropes, are for moving the X and Y axis. [Pulley Img](https://images-na.ssl-images-amazon.com/images/I/711O%2BOcwRrL._SY355_.jpg)
+
+Those are fixed to the X and Y axis motors, with a metal wheel.
