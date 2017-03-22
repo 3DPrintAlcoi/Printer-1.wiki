@@ -28,3 +28,11 @@ Price: _--€_
 Parts: _Bowden Extruder, Extruder X, 7 segments screen, Mono Hotend_
 
 Price: _--€_
+### 72:
+Parts: _Direct Extruder, Extruder X, Raspberry pi screen, Mono Hotend_
+
+Price: _--€_
+### 54:
+Parts: _Direct Extruder, Extruder X, 7 segments screen, Double Hotend_
+
+Price: _--€_
