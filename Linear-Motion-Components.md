@@ -28,3 +28,11 @@ You can buy it from [Amazon](https://www.amazon.es/dp/B012C4NJTK/ref=wl_it_dp_o_
 Those kind of rubber ropes, are for moving the X and Y axis. [Pulley Img](https://images-na.ssl-images-amazon.com/images/I/711O%2BOcwRrL._SY355_.jpg)
 
 Those are fixed to the X and Y axis motors, with a metal wheel.
+
+You can buy them from [Amazon](https://www.amazon.es/dp/B016VVV4TW/ref=wl_it_dp_o_pC_nS_img?_encoding=UTF8&colid=3JMDKDAOY8XZX&coliid=I18SMNYF0HJNRZ&psc=1)
+
+
+### Stepper Motors
+Those move all the axis and the extruder. [Stepper Motor Img](https://images-na.ssl-images-amazon.com/images/I/51pg-sHp-zL._SL1000_.jpg)
+
+You can buy them from [Amazon](https://www.amazon.es/dp/B01M7PCGTJ/ref=wl_it_dp_o_pC_nS_img?_encoding=UTF8&colid=3JMDKDAOY8XZX&coliid=IWHO3BAVBN4J1)
