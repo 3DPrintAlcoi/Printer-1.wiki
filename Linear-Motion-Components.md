@@ -1,0 +1,16 @@
+# Linear motion components
+## Here you can find all the info for buying and making to work your linear motion.
+
+### Threaded rod:
+This is the main linar motion piece:
+![Threaded Rod](http://bcndynamics.com/sites/default/files/120-v-roscada_6.jpg)
+
+This is joined with one of the 2 X axis motor, and through it, there's a nut, that's fixed to the X axis movement.
+You can buy it from [https://www.amazon.es/dp/B00MDI9VR0/ref=wl_it_dp_o_pC_nS_img?_encoding=UTF8&colid=3JMDKDAOY8XZX&coliid=IHTHSD23MKGDW](Amazon)
+
+
+### Smooth Rod:
+This is for orienting all the axis, for never getting blended:
+![Smooth Rod](http://bcndynamics.com/sites/default/files/121-v-lisa.jpg)
+
+You can buy it from [https://www.amazon.es/dp/B01DXBG0HY/ref=wl_it_dp_o_pC_nS_img?_encoding=UTF8&colid=3JMDKDAOY8XZX&coliid=IUDHWFD3A76EH](Amazon)
